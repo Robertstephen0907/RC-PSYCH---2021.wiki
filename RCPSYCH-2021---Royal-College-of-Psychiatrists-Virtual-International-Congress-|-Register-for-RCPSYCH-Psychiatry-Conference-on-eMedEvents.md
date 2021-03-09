@@ -1,0 +1,3 @@
+Welcome to the RC-PSYCH---2021 wiki!
+  [Royal College of Psychiatrists (RCPSYCH) Virtual International Congress 2021](https://www.emedevents.com/online-cme-courses/others/royal-college-of-psychiatrists-rcpsych-international-congress-2021) is organized by the Royal College of Psychiatrists (RCPSYCH) and will be held from Jun 21 - 24, 2021. The Congress in total is worth 24 CPD points.
+![](https://www.emedevents.com/online-cme-courses/others/royal-college-of-psychiatrists-rcpsych-international-congress-2021)
